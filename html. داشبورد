@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تقرير مالي - معهد دايركت (شهر 1 - 2026)</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            direction: rtl;
+            text-align: right;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+        h1, h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: white;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: right;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        .total-row {
+            background-color: #e6f7ff;
+            font-weight: bold;
+        }
+        .profit-loss {
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .positive {
+            color: #27ae60;
+        }
+        .negative {
+            color: #e74c3c;
+        }
+    </style>
+</head>
+<body>
+    <h1>تقرير مالي - معهد دايركت (شهر 1 - 2026)</h1>
+
+    <!-- قسم المصروفات الثابتة -->
+    <h2>1. المصروفات الثابتة الشهرية</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>المسلسل</th>
+                <th>التاريخ</th>
+                <th>رقم الفاتورة</th>
+                <th>قيمة الفاتورة (د.إ)</th>
+                <th>اسم المورد</th>
+                <th>الغرض من الصرف</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>2026-01-31</td>
+                <td>---</td>
+                <td>3038.33</td>
+                <td>دايركت سكوب</td>
+                <td>إيجار المكتب</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>2026-02-02</td>
+                <td>126234353988</td>
+                <td>17542.00</td>
+                <td>الأنصارى للصرافة</td>
+                <td>رواتب شهر 1 - 2026</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>2026-02-04</td>
+                <td>B2B390755396</td>
+                <td>837.44</td>
+                <td>اتصالات</td>
+                <td>فواتير الموبايلات + الخط الأرضي</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="3"><strong>إجمالي المصروفات الثابتة</strong></td>
+                <td><strong>21417.77</strong></td>
+                <td colspan="2"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- قسم المصروفات المتغيرة -->
+    <h2>2. المصروفات المتغيرة الشهرية</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>المسلسل</th>
+                <th>التاريخ</th>
+                <th>رقم الفاتورة</th>
+                <th>قيمة الفاتورة (د.إ)</th>
+                <th>اسم المورد</th>
+                <th>الغرض من الصرف</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>2026-01-04</td>
+                <td>336280878</td>
+                <td>65.09</td>
+                <td>ZOOM</td>
+                <td>اشتراك زوم لمدة شهر</td>
+            </tr>
+            <tr class="total-row">
+                <td colspan="3"><strong>إجمالي المصروفات المتغيرة</strong></td>
+                <td><strong>65.09</strong></td>
+                <td colspan="2"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- قسم صافي الأرباح والخسائر -->
+    <h2>3. صافي الأرباح والخسائر</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>النوع</th>
+                <th>مدين (د.إ)</th>
+                <th>دائن (د.إ)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>المصروفات الثابتة الشهرية</td>
+                <td>21417.77</td>
+                <td>---</td>
+            </tr>
+            <tr>
+                <td>المصروفات المتغيرة الشهرية</td>
+                <td>65.09</td>
+                <td>---</td>
+            </tr>
+            <tr>
+                <td>الإيرادات</td>
+                <td>---</td>
+                <td>0.00</td>
+            </tr>
+            <tr class="total-row">
+                <td><strong>صافي الربح/الخسارة</strong></td>
+                <td colspan="2" class="negative"><strong>-21482.86</strong></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <!-- ملخص عام -->
+    <h2>4. ملخص عام</h2>
+    <table>
+        <tbody>
+            <tr>
+                <td><strong>إجمالي المصروفات الثابتة:</strong></td>
+                <td>21417.77 د.إ</td>
+            </tr>
+            <tr>
+                <td><strong>إجمالي المصروفات المتغيرة:</strong></td>
+                <td>65.09 د.إ</td>
+            </tr>
+            <tr>
+                <td><strong>إجمالي المصروفات:</strong></td>
+                <td>21482.86 د.إ</td>
+            </tr>
+            <tr>
+                <td><strong>الإيرادات:</strong></td>
+                <td>0.00 د.إ</td>
+            </tr>
+            <tr class="total-row">
+                <td><strong>صافي الخسارة:</strong></td>
+                <td class="negative">-21482.86 د.إ</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>
